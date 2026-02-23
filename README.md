@@ -1,48 +1,47 @@
-# 🪪 ID Card to Text Generator
+# 🪪 ID Card to Text Generator (Next.js)
 
-An AI-powered web application that extracts text from ID cards using Optical Character Recognition (OCR).  
-Upload an ID card image and instantly get structured text output.
+An AI-powered web application built with Next.js that extracts text from ID cards using Optical Character Recognition (OCR).
+
+Upload an image of an ID card and instantly get extracted text displayed on the screen.
 
 ---
 
 ## 🚀 Features
 
-- 📤 Upload ID card image (JPG / PNG)
-- 🔍 Extract text using OCR
-- 🧠 AI-based text processing
-- 📄 Structured output display
-- ⚡ Fast and responsive UI
-- 🌐 Web-based application
+- 📤 Upload ID card images (JPG / PNG / JPEG)
+- 🔍 Extract text using OCR (Tesseract.js)
+- ⚡ Fast and responsive UI with Next.js
+- 🌐 API routes for backend processing
+- 📱 Mobile-friendly design
 
 ---
 
 ## 🛠 Tech Stack
 
-**Frontend:**
-- HTML5
-- CSS3
-- JavaScript
-
-**Backend:**
-- Python
-- Flask
-
-**OCR & Image Processing:**
-- Tesseract OCR
-- OpenCV
+- **Next.js**
+- **React**
+- **TypeScript**
+- **Tesseract.js**
+- **Tailwind CSS**
 
 ---
 
 ## 📂 Project Structure
 
-id-card-to-text-generator/
+
+card-to-text-generator/
 │
-├── static/
-├── templates/
-├── uploads/
-├── app.py
-├── requirements.txt
+├── app/
+│ ├── page.tsx
+│ ├── api/
+│ │ └── extract/route.ts
+│
+├── components/
+├── public/
+├── styles/
+├── package.json
 └── README.md
+
 
 ---
 
@@ -50,73 +49,53 @@ id-card-to-text-generator/
 
 ### 1️⃣ Clone the Repository
 
-git clone https://github.com/your-username/your-repo-name.git  
-cd your-repo-name  
+git clone https://github.com/rajsingh9898/card-to-text-generator.git
 
-### 2️⃣ Create Virtual Environment (Recommended)
+cd card-to-text-generator
 
-python -m venv venv  
-venv\Scripts\activate   (For Windows)
+### 2️⃣ Install Dependencies
+npm install
 
-### 3️⃣ Install Dependencies
+### 3️⃣ Run Development Server
+npm run dev
 
-pip install -r requirements.txt  
+Open in your browser:
 
-### 4️⃣ Run the Application
+http://localhost:3000
+🖼 How It Works
 
-python app.py  
+User uploads an ID card image.
 
-Open in browser:
+Image is sent to a Next.js API route.
 
-http://127.0.0.1:5000
+Tesseract.js processes the image.
 
----
-
-## 🖼 How It Works
-
-1. User uploads ID card image.
-2. Image preprocessing is applied.
-3. OCR extracts text from image.
-4. Extracted text is displayed on the web page.
-
----
-
-## 📸 Screenshot
-
-(Add your project screenshot below)
-
-![App Screenshot](screenshot.png)
-
----
+Extracted text is displayed on the UI.
 
 ## 🔮 Future Improvements
 
-- 🧾 Structured data extraction (Name, DOB, ID Number)
-- 📊 Export results as PDF / JSON
-- ☁️ Cloud deployment
-- 🔐 Secure file handling
-- 📱 Improved mobile responsiveness
+Structured data extraction (Name, DOB, ID Number)
 
----
+Export results as PDF / JSON
+
+Authentication system
+
+Enhanced UI/UX
 
 ## 🤝 Contributing
 
-Pull requests are welcome. For major changes, please open an issue first to discuss improvements.
-
----
+Pull requests are welcome. For major changes, please open an issue first.
 
 ## 📜 License
 
 This project is licensed under the MIT License.
 
----
-
 ## 👨‍💻 Author
 
-Raj Singh  
-AI & ML Enthusiast 🚀  
-GitHub: https://github.com/your-username
+Raj Singh
 
----
+AI & ML Enthusiast
+
+GitHub: https://github.com/rajsingh9898
 
 ⭐ If you like this project, give it a star!
