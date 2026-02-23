@@ -1,0 +1,270 @@
+﻿
+> idcard-generator@0.1.0 build
+> next build
+
+node.exe : ΓÜá 
+Warning: Next.js 
+inferred your 
+workspace root, 
+but it may not be 
+correct.
+At line:1 char:1
++ & "C:\Program Fil
+es\nodejs/node.exe"
+ "C:\Program Files\
+nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo 
+             : No  
+  tSpecified: (Γ   
+ Üá Warning: Ne    
+...not be corr    
+ect.:String) [    
+], RemoteExcep    
+tion
+    + FullyQualifi 
+   edErrorId : Na  
+  tiveCommandErr   
+ or
+ 
+ We detected 
+multiple lockfiles 
+and selected the 
+directory of 
+C:\Users\Raj Singh\
+package-lock.json 
+as the root 
+directory.
+ To silence this 
+warning, set 
+`turbopack.root` 
+in your Next.js 
+config, or 
+consider removing 
+one of the 
+lockfiles if it's 
+not needed.
+   See https://next
+js.org/docs/app/api
+-reference/config/n
+ext-config-js/turbo
+pack#root-directory
+ for more 
+information.
+ Detected 
+additional 
+lockfiles: 
+   * C:\Users\Raj S
+ingh\Desktop\idcard
+ to text\package-lo
+ck.json
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Error: Cannot 
+apply unknown 
+utility class 
+`bg-background`. 
+Are you using CSS 
+modules or similar 
+and missing 
+`@reference`? https
+://tailwindcss.com/
+docs/functions-and-
+directives#referenc
+e-directive
+    [2m[at 
+onInvalidCandidate 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:21:1314)][0m
+    [2m[at Te 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:16:36652)][0m
+    [2m[at 
+C:\Users\Raj Singh\
+Desktop\idcard to t
+ext\node_modules\ta
+ilwindcss\dist\lib.
+js:21:355][0m
+    [2m[at Rr 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:3:1718)][0m
+    [2m[at _ 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:3:1377)][0m
+    [2m[at $e 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:21:172)][0m
+    [2m[at un 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\t
+ailwindcss\dist\lib
+.js:38:294)][0m
+    [2m[at process
+.processTicksAndRej
+ections (node:inter
+nal/process/task_qu
+eues:105:5)][0m
+    [2m[at async 
+cn (C:\Users\Raj Si
+ngh\Desktop\idcard 
+to text\node_module
+s\tailwindcss\dist\
+lib.js:38:631)][0m
+    [2m[at async 
+Xr (C:\Users\Raj Si
+ngh\Desktop\idcard 
+to text\node_module
+s\@tailwindcss\node
+\dist\index.js:10:3
+417)][0m
+
+> Build error 
+occurred
+Error: Turbopack 
+build failed with 
+1 errors:
+./Desktop/idcard 
+to text/app/globals
+.css
+Error evaluating 
+Node.js code
+CssSyntaxError: 
+tailwindcss: 
+C:\Users\Raj Singh\
+Desktop\idcard to t
+ext\app\globals.css
+:1:1: Cannot apply 
+unknown utility 
+class 
+`bg-background`. 
+Are you using CSS 
+modules or similar 
+and missing 
+`@reference`? https
+://tailwindcss.com/
+docs/functions-and-
+directives#referenc
+e-directive
+    at Input.error 
+(Desktop/idcard to 
+text/node_modules/p
+ostcss/lib/input.js
+:135:16) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\fb5c2_88adb1a8
+._.js:4651:22]
+    at Root.error 
+(Desktop/idcard to 
+text/node_modules/p
+ostcss/lib/node.js:
+146:32) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\fb5c2_88adb1a8
+._.js:928:38]
+    [at 
+Object.Once 
+(C:\Users\Raj Singh
+\Desktop\idcard to 
+text\node_modules\@
+tailwindcss\postcss
+\dist\index.js:10:6
+911)]
+    [at process.pro
+cessTicksAndRejecti
+ons (node:internal/
+process/task_queues
+:105:5)]
+    at async LazyRe
+sult.runAsync 
+(Desktop/idcard to 
+text/node_modules/p
+ostcss/lib/lazy-res
+ult.js:293:11) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\fb5c2_88adb1a8
+._.js:6206:21]
+    at async 
+transform (turbopac
+k:///[turbopack-nod
+e]/transforms/postc
+ss.ts:70:34) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\[root-of-the-s
+erver]__1875dd72._.
+js:146:36]
+    at async run (t
+urbopack:///[turbop
+ack-node]/ipc/evalu
+ate.ts:92:23) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\[root-of-the-s
+erver]__7652fce7._.
+js:443:31]
+
+Import trace:
+  Client Component 
+Browser:
+    
+./Desktop/idcard 
+to text/app/globals
+.css [Client 
+Component Browser]
+    
+./Desktop/idcard 
+to text/app/layout.
+tsx [Server 
+Component]
+
+
+    at async 
+transform (turbopac
+k:///[turbopack-nod
+e]/transforms/postc
+ss.ts:70:34) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\[root-of-the-s
+erver]__1875dd72._.
+js:146:36])
+    at async run (t
+urbopack:///[turbop
+ack-node]/ipc/evalu
+ate.ts:92:23) 
+[C:\Users\Raj Singh
+\Desktop\idcard to 
+text\.next\build\ch
+unks\[root-of-the-s
+erver]__7652fce7._.
+js:443:31])
